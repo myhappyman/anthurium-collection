@@ -80,7 +80,18 @@
       ],
       "parentage": "(papillilaminum × dressleri) × (RLFS × Mr.Worldwide)",
       "provenanceGrade": "documented",
-      "noteKo": "씨앗으로 받은 개체. 아직 보유 사진은 없고 나눔 게시물 캡처만 있음."
+      "noteKo": "코모리(komori.kr)님의 인스타그램 씨앗나눔 이벤트에 당첨돼 받은 개체. 일정이 맞아 2026-12-01 코모리님을 오프라인에서 직접 만나 받았고, 늦게 받은 만큼 발아한 유묘 중에서 직접 골라 5개체를 받음. 받을 당시 둥근 본잎 1장 남짓의 어린 유묘로, 포트 3개에 나눠 심긴 상태.",
+      "events": [
+        {
+          "type": "note",
+          "summary": "코모리님 인스타그램 씨앗나눔 이벤트 당첨"
+        },
+        {
+          "type": "note",
+          "summary": "코모리님을 오프라인에서 직접 만나 발아 유묘 5개체를 골라 수령",
+          "date": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "papillilaminum-rlxfs-x-rl-self",
