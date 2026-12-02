@@ -1,6 +1,6 @@
 const SERVICE_WORKER_SOURCE = `
 const CACHE_NAME = "anthurium-public-v1";
-const PUBLIC_SHELL = ["/", "/catalog", "/lineage", "/icon.svg"];
+const PUBLIC_SHELL = ["/", "/specimens", "/icon.svg"];
 const PRIVATE_PREFIXES = ["/dashboard", "/auth", "/api"];
 
 self.addEventListener("install", (event) => {

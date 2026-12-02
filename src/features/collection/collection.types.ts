@@ -35,7 +35,6 @@ export const specimenSchema = z.object({
   displayName: z.string().min(1),
   label: z.string().min(1),
   kind: specimenKindSchema,
-  catalogRefs: z.array(z.string()),
   parentage: z.string().nullable(),
   provenanceGrade: provenanceGradeSchema,
   noteKo: z.string().optional(),

@@ -8,7 +8,6 @@ export default defineConfig([
   globalIgnores([
     ".next/**",
     "node_modules/**",
-    "web/**",
     "next-env.d.ts",
     "src/types/database.types.ts",
   ]),
