@@ -250,7 +250,14 @@
     ]
   },
   "antolakii-no3": {
-    "photos": []
+    "photos": [
+      {
+        "src": "/collection/antolakii-no3/01-a8bfcc18.jpg",
+        "width": 360,
+        "height": 480,
+        "original": "docs/ref/bvep PlantArchive no.3/20E7D94B-A551-4C6E-BF52-E20C2C1113D3_4_5005_c.jpeg"
+      }
+    ]
   },
   "michelle-x-red-crystallinum": {
     "photos": [
