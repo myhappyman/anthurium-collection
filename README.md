@@ -1,11 +1,10 @@
 # Anthurium Archive
 
-안스리움 공개 도감과 개인 브리딩 계보를 함께 관리하는 Next.js PWA입니다.
+직접 기르는 안스리움 보유 개체의 사진과 출처 기록을 모으는 Next.js 아카이브입니다.
 
 ## 현재 구현 범위
 
-- 기존 `data/taxa.json` 기반 공개 도감
-- 팬·줌·검색·혈통 강조가 가능한 공개 계보 캔버스
+- `data/collection.json` 기반 보유 개체 모음 (`/specimens`)
 - 이메일 매직링크 인증
 - 유전 개체와 실제 화분 분리
 - 줄기 절단·오프셋·분주·조직배양 복제 기록
@@ -72,7 +71,7 @@ npm install
 npm run dev
 ```
 
-Supabase를 연결하지 않아도 공개 정적 도감과 계보를 확인할 수 있습니다.
+Supabase를 연결하지 않아도 보유 개체 모음(`/specimens`)을 확인할 수 있습니다.
 관리 데이터 저장과 인증은 Supabase 연결 후 동작합니다.
 
 ## Supabase 로컬 실행
@@ -97,17 +96,6 @@ npm run db:types
 NEXT_PUBLIC_SUPABASE_URL=
 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
 ```
-
-기존 도감 데이터를 클라우드 데이터베이스로 가져올 때만 서비스 역할 키가
-추가로 필요합니다.
-
-```bash
-export SUPABASE_SERVICE_ROLE_KEY="..."
-npm run catalog:import
-```
-
-서비스 역할 키는 브라우저 변수나 Vercel의 `NEXT_PUBLIC_*` 변수로 등록하면
-안 됩니다.
 
 ## 공개 URL
 
@@ -148,6 +136,4 @@ Docker가 실행 중일 때는 Supabase 마이그레이션과 RLS 테스트도 �
 3. Auth의 Site URL과 Redirect URL에 실제 도메인을 추가합니다.
 4. Vercel 프로젝트에 공개 Supabase 환경 변수 두 개를 설정합니다.
 5. Git 기반 프로덕션 배포를 수행합니다.
-6. 배포 후 소유자 프로필을 만들고 `npm run catalog:import`를 한 번 실행합니다.
-
-현재 `web/` 정적 프로토타입은 마이그레이션 검증이 끝날 때까지 보존합니다.
+6. 배포 후 소유자 프로필을 만듭니다.

@@ -17,3 +17,6 @@ supabase/.temp/
 
 # Hallmark 감사·비교 기록 (로컬 전용)
 .hallmark/
+
+# bkit 플러그인 상태·감사 기록 (로컬 전용)
+.bkit/

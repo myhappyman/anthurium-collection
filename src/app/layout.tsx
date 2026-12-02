@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     default: "안스리움 컬렉션",
     template: "%s | 안스리움 컬렉션",
   },
-  description: "안스리움 도감과 브리딩 계보를 기록하고 공유합니다.",
+  description: "직접 기르는 안스리움 개체의 사진과 출처 기록을 모은 아카이브입니다.",
 };
 
 export const viewport: Viewport = {
@@ -47,8 +47,6 @@ export default function RootLayout({ children }: RootLayoutProps) {
               Anthurium Archive
             </Link>
             <nav aria-label="주요 메뉴">
-              <Link href="/catalog">도감</Link>
-              <Link href="/lineage">계보</Link>
               <Link href="/specimens">보유 개체</Link>
               <Link href="/dashboard">관리</Link>
             </nav>
@@ -59,11 +57,11 @@ export default function RootLayout({ children }: RootLayoutProps) {
           <div className="container site-footer-row">
             <p className="site-footer-mark">Anthurium Archive</p>
             <p className="site-footer-close">
-              안스리움 도감
+              보유 개체
               <br />
-              컬렉션
+              사진
               <br />
-              브리딩 기록
+              출처 기록
             </p>
           </div>
         </footer>

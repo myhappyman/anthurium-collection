@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { getCatalogNode } from "@/features/catalog/catalog.queries";
 import {
   getSpecimen,
   getSpecimens,
@@ -52,9 +51,6 @@ export default async function SpecimenDetailPage({
     notFound();
   }
 
-  const catalogNodes = specimen.catalogRefs
-    .map((id) => getCatalogNode(id))
-    .filter((node) => node !== undefined);
   // SHOW_PRIVATE_RECORDS 가 꺼진 환경(배포본)에서는 항상 null 이라 아래 섹션이 생성되지 않는다
   const privateRecord = getPrivateRecord(specimen.id);
   const acquisition = privateRecord?.acquisition ?? null;
@@ -229,24 +225,6 @@ export default async function SpecimenDetailPage({
                 </li>
               ))}
             </ul>
-          </section>
-        ) : null}
-
-        {catalogNodes.length > 0 ? (
-          <section className="relation-section">
-            <h2>관련 도감 항목</h2>
-            <ol className="index index--two">
-              {catalogNodes.map((node) => (
-                <li key={node.id}>
-                  <p className="index-name">
-                    <Link href={`/catalog/${node.id}`}>{node.displayName}</Link>
-                  </p>
-                  {node.scientificName ? (
-                    <p className="latin">{node.scientificName}</p>
-                  ) : null}
-                </li>
-              ))}
-            </ol>
           </section>
         ) : null}
       </div>

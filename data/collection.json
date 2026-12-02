@@ -6,9 +6,6 @@
       "displayName": "빌레나오럼",
       "label": "Villenaorum",
       "kind": "species",
-      "catalogRefs": [
-        "villenaorum"
-      ],
       "parentage": null,
       "provenanceGrade": "none",
       "noteKo": "트래킹 자료 없음. 보유 사진만 등록."
@@ -19,9 +16,6 @@
       "displayName": "미쉘 × 미쉘",
       "label": "Michelle x Michelle",
       "kind": "hybrid",
-      "catalogRefs": [
-        "michelle"
-      ],
       "parentage": "Michelle × Michelle",
       "provenanceGrade": "none",
       "noteKo": "트래킹 자료 없음. 보유 사진만 등록."
@@ -32,10 +26,6 @@
       "displayName": "레드 마마 × (칼라블랙키 × 레드 크리스탈리넘)",
       "label": "RedMama x (carlablackiae x RedCrystallinum)",
       "kind": "hybrid",
-      "catalogRefs": [
-        "carlablackiae",
-        "red-crystallinum"
-      ],
       "parentage": "RedMama × (carlablackiae × RedCrystallinum)",
       "provenanceGrade": "none",
       "noteKo": "모주 레드 마마, 부주 칼라블랙키 × 레드 크리스탈리넘. 판매자 당당님이 직접 교배해 씨들링한 개체로, '(자라 × 미쉘) × pap x-one' 구매 시 서비스로 받음. 계통은 당당님 설명에 따른 것으로 문서 증빙은 없음. 도감의 '다크 마마'와는 별개 이름."
@@ -46,9 +36,6 @@
       "displayName": "칼라블랙키 (OG1 × OG5) × LP.SPD-100",
       "label": "Carlablackiae (OG1 x OG5) x (LP.SPD-100)",
       "kind": "species",
-      "catalogRefs": [
-        "carlablackiae"
-      ],
       "parentage": "carlablackiae (OG1 × OG5) × carlablackiae LP.SPD-100 (RA5 × RA10)",
       "provenanceGrade": "documented",
       "noteKo": "원종 간 교배(칼라블랙키 × 칼라블랙키). 모주는 OG1 × OG5, 부주 LP.SPD-100은 RA5 × RA10 조합. 모주·부주 사진이 증빙으로 있음."
@@ -59,9 +46,6 @@
       "displayName": "안톨라키 (BVEP)",
       "label": "bvep",
       "kind": "species",
-      "catalogRefs": [
-        "antolakii"
-      ],
       "parentage": null,
       "provenanceGrade": "documented",
       "noteKo": "트래킹 대화로 이전 소유 경로가 확인된 안톨라키. 더 이전 계통 정보는 확인되지 않음."
@@ -72,12 +56,6 @@
       "displayName": "(파필리라미넘 × 드레스러리) × (RLFS × Mr.Worldwide)",
       "label": "(Papillilaminum x Dressleri) x (RLFS x Mr.Worldwide)",
       "kind": "seed",
-      "catalogRefs": [
-        "papillilaminum",
-        "dressleri",
-        "fs",
-        "rl"
-      ],
       "parentage": "(papillilaminum × dressleri) × (RLFS × Mr.Worldwide)",
       "provenanceGrade": "documented",
       "noteKo": "코모리(komori.kr)님의 인스타그램 씨앗나눔 이벤트에 당첨돼 받은 개체. 일정이 맞아 2026-12-01 코모리님을 오프라인에서 직접 만나 받았고, 늦게 받은 만큼 발아한 유묘 중에서 직접 골라 5개체를 받음. 받을 당시 둥근 본잎 1장 남짓의 어린 유묘로, 포트 3개에 나눠 심긴 상태.",
@@ -99,11 +77,6 @@
       "displayName": "파필리라미넘 (RL × FS) × RL self",
       "label": "papillilaminum (rl x fs) x rl self",
       "kind": "species",
-      "catalogRefs": [
-        "papillilaminum",
-        "rl",
-        "fs"
-      ],
       "parentage": "(RL × FS) × RL self",
       "provenanceGrade": "documented",
       "noteKo": "원종 간 교배(파필리라미넘 × 파필리라미넘). RL(랄프 라이넘)과 FS(포트 셔먼)는 모두 파필리라미넘 계통. The Grove self 씨들링을 재판매처에서 구매. 폴더명의 'selft'는 'self'의 오타로 보고 정리."
@@ -114,9 +87,6 @@
       "displayName": "RVDP s1",
       "label": "rvdp s1",
       "kind": "hybrid",
-      "catalogRefs": [
-        "rvdp"
-      ],
       "parentage": "RVDP self (S1)",
       "provenanceGrade": "photo",
       "noteKo": "'s1'은 self 1세대를 뜻함. 판매 페이지의 성체·유묘 사진을 증빙으로 보관."
@@ -127,12 +97,6 @@
       "displayName": "(자라 × 미쉘) × pap x-one",
       "label": "(Zara x Michelle) x pap x-one",
       "kind": "hybrid",
-      "catalogRefs": [
-        "zara",
-        "michelle",
-        "papillilaminum-x-one",
-        "papillilaminum"
-      ],
       "parentage": "(Zara × Michelle) × pap x-one",
       "provenanceGrade": "documented",
       "noteKo": "'pap x-one'은 자료에 설명이 없어 폴더명 그대로 기록. 이전 소유자가 2025년 5월 24일 로이로스터스 플랜티티마켓에서 구매한 개체(원 셀러명 미확인)."
@@ -143,10 +107,6 @@
       "displayName": "미드나잇 벨벳 × FS×RL (jv clone)",
       "label": "MIDNIGHT VELVET x FS x RL (jv clone)",
       "kind": "hybrid",
-      "catalogRefs": [
-        "fs",
-        "rl"
-      ],
       "parentage": "Midnight Velvet × FS×RL (jv clone)",
       "provenanceGrade": "documented",
       "noteKo": "세 단계 소유 이력이 모두 캡처로 남아 있는 개체. 라벨 원문은 'MIDNIGHT VELVET X FS x RL (jv clone)'."
@@ -157,9 +117,6 @@
       "displayName": "크리스탈리넘",
       "label": "crystallinum",
       "kind": "species",
-      "catalogRefs": [
-        "crystallinum"
-      ],
       "parentage": null,
       "provenanceGrade": "none",
       "noteKo": "판매 제목에는 '크리스탈리넘 하이브리드'로 기재되어 있어 순수 원종 여부는 미확인."
@@ -170,9 +127,6 @@
       "displayName": "베쎄 aff.",
       "label": "besseae aff",
       "kind": "species",
-      "catalogRefs": [
-        "besseae"
-      ],
       "parentage": null,
       "provenanceGrade": "none",
       "noteKo": "'aff.'(affinis) 표기 그대로 유지. 베쎄 유사종으로 유통된 개체이며 정확한 동정은 미확인. 원 모주 정보는 추후 확인되면 추가 예정."
@@ -183,9 +137,6 @@
       "displayName": "에이스 오브 스페이드 (A.O.S)",
       "label": "Ace of spade",
       "kind": "hybrid",
-      "catalogRefs": [
-        "ace-of-spades"
-      ],
       "parentage": null,
       "provenanceGrade": "documented",
       "noteKo": "A.O.S는 Ace of Spades의 줄임말. 최근 뿌리가 연속으로 녹아 뿌리 정리 후 벌브를 나눠 2개체로 분리함.",
@@ -202,10 +153,6 @@
       "displayName": "레드 크리스탈리넘 Var × (레드 도라야끼 × K.O.S)",
       "label": "RedCrystallinum Var x (RedDorayaki x K.O.S)",
       "kind": "hybrid",
-      "catalogRefs": [
-        "red-crystallinum",
-        "dorayaki"
-      ],
       "parentage": "RedCrystallinum Var × (RedDorayaki × K.O.S)",
       "provenanceGrade": "none",
       "noteKo": "나눔 받은 씨들링이 깨어난 개체. 이벤트로 받은 2개 중 하나만 살아남아 키우는 중. 'Var'와 'K.O.S'는 자료에 설명이 없어 폴더명 그대로 기록. 레드 도라야끼는 도감의 도라야끼와 같은 계통인지 미확인."
@@ -216,9 +163,6 @@
       "displayName": "파필리라미넘 (파나마) F1",
       "label": "papillilaminum (Panama) F1",
       "kind": "species",
-      "catalogRefs": [
-        "papillilaminum"
-      ],
       "parentage": null,
       "provenanceGrade": "documented",
       "noteKo": "파나마 산지 표기의 파필리라미넘 F1. 공구 개체의 바텀 부분을 분촉해 나눔 받은 것."
@@ -230,9 +174,6 @@
       "displayName": "퍼플 크리스탈리넘 s1",
       "label": "Red Crystallinum 'Tezula Purple' S1",
       "kind": "hybrid",
-      "catalogRefs": [
-        "red-crystallinum"
-      ],
       "parentage": "Red Crystallinum 'Tezula Purple' self (S1)",
       "provenanceGrade": "documented",
       "noteKo": "모주 퍼플 크리스탈리넘(라벨 표기 Red Crystallinum 'Tezula Purple', 테줄라 출신)의 self 씨들링. 판매 페이지 문구는 '테줄라 출신의 레드크리스탈리넘 셀프 시들링, 선구매자 순서대로 좋은 개체 선별하여 발송'. 판매처가 보여 준 모주는 짙은 퍼플 벨벳 잎에 분홍빛 잎맥. 2026-11-11 도착, 동봉 라벨 표기는 Red Crystallinum 'Tezula Purple' S1. 도착 당시 잎 3장 남짓의 유묘로, 짙은 녹색 벨벳 잎에 은백색 잎맥.",
@@ -255,9 +196,6 @@
       "displayName": "안톨라키 No.3 (BVEP)",
       "label": "Antolakii No.3, BVEP",
       "kind": "species",
-      "catalogRefs": [
-        "antolakii"
-      ],
       "parentage": "antolakii (Scott Cohen) self (S1), 선별 개체 No.3의 분주",
       "provenanceGrade": "photo",
       "noteKo": "판매명 '안스리움 안톨라키 No.3 / Antolakii, BVEP'. 한국 브리더 박건(플랜트아카이브 운영)이 보유한 미국 브리더 스콧 코헨(Scott Cohen)의 안톨라키를 자가 교배(S1)해 얻은 실생 중 선별한 개체로, 'No.3'으로 불린다. 이 개체는 No.3을 분주한 클론이라 자라면 선별 당시 No.3과 거의 같은 모습이 될 것으로 본다. 증빙으로 모주(스콧 코헨 안톨라키) 사진 1장과 No.3 선별 당시 사진 2장이 있으며, 보유 개체의 현재 사진은 추후 등록 예정.",
