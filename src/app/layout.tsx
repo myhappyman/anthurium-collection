@@ -43,6 +43,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <header className="site-header">
           <div className="container site-header-row">
             <Link aria-label="홈으로" className="brand" href="/">
+              <span aria-hidden="true" className="brand-mark" />
               Anthurium Archive
             </Link>
             <nav aria-label="주요 메뉴">

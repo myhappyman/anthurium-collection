@@ -243,12 +243,24 @@ input[type="checkbox"] {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
   color: var(--color-ink);
   font-family: var(--font-display);
   font-size: var(--text-lg);
   font-weight: 400;
   white-space: nowrap;
   text-decoration: none;
+}
+
+/* 사슴 마크: 투명 PNG를 마스크로 써서 글자색(currentColor)을 그대로 따른다 */
+.brand-mark {
+  flex: none;
+  width: 1.35em;
+  aspect-ratio: 242 / 256;
+  background-color: currentColor;
+  mask: url("/brand-mark.png") center / contain no-repeat;
 }
 
 .site-header nav {
