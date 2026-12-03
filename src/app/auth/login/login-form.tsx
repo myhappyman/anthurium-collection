@@ -10,6 +10,19 @@ type SubmissionState =
   | { status: "success"; message: string }
   | { status: "error"; message: string };
 
+/** Supabase 원문 대신 무엇이 잘못됐고 어떻게 하면 되는지 알려 준다 */
+function describeLoginError(status: number | undefined) {
+  if (status === 429) {
+    return "로그인 링크를 너무 자주 요청했습니다. 1분쯤 뒤에 다시 시도해 주세요.";
+  }
+
+  if (status !== undefined && status >= 400 && status < 500) {
+    return "이 이메일로는 로그인 링크를 보낼 수 없습니다. 등록된 주소인지 확인해 주세요.";
+  }
+
+  return "로그인 링크를 보내지 못했습니다. 연결 상태를 확인하고 다시 시도해 주세요.";
+}
+
 export function LoginForm() {
   const [state, setState] = useState<SubmissionState>({ status: "idle" });
 
@@ -34,7 +47,7 @@ export function LoginForm() {
     });
 
     if (error) {
-      setState({ status: "error", message: error.message });
+      setState({ status: "error", message: describeLoginError(error.status) });
       return;
     }
 

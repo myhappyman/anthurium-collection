@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 
-import {
-  getCollectionSummary,
-  getSpecimens,
-} from "@/features/collection/collection.queries";
+import { getSpecimensNewestFirst } from "@/features/collection/collection.queries";
 import { SpecimenCard } from "@/features/collection/components/specimen-card";
 import { getTrackingCounts } from "@/features/collection/private-records";
 
@@ -13,43 +10,28 @@ export const metadata: Metadata = {
 };
 
 export default function SpecimensPage() {
-  const specimens = getSpecimens();
-  const summary = getCollectionSummary();
+  const specimens = getSpecimensNewestFirst();
   const trackingCounts = getTrackingCounts();
 
   return (
     <>
       <section className="index-hero">
-        <div className="container index-hero-grid">
-          <div>
-            <h1>보유 개체</h1>
-            <p className="lead">
-              실제 화분 단위로 사진과 출처 증빙을 모았습니다. 계통은 라벨·판매자 자료에 적힌 내용만
-              기록합니다.
-            </p>
-          </div>
-          <dl className="facts facts--figures" aria-label="보유 현황">
-            <div>
-              <dt>보유 개체</dt>
-              <dd>{summary.total}</dd>
-            </div>
-            <div>
-              <dt>출처 증빙 있음</dt>
-              <dd className="figure--signal">{summary.documented}</dd>
-            </div>
-            <div>
-              <dt>판매자 사진만</dt>
-              <dd>{summary.photo}</dd>
-            </div>
-            <div>
-              <dt>보유 사진</dt>
-              <dd>{summary.photoCount}</dd>
-            </div>
-          </dl>
+        <div className="container">
+          <h1>보유 개체</h1>
+          <p className="lead">
+            실제 화분 단위로 사진과 출처 증빙을 모았습니다. 계통은 라벨·판매자 자료에 적힌 내용만
+            기록합니다.
+          </p>
         </div>
       </section>
-      <section className="guide">
+      <section className="guide" aria-labelledby="plates-title">
         <div className="container">
+          <div className="plates-head">
+            <h2 className="visually-hidden" id="plates-title">
+              개체 목록
+            </h2>
+            <p>최근 들인 순</p>
+          </div>
           <ol className="plates">
             {specimens.map((specimen) => (
               <SpecimenCard

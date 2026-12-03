@@ -23,11 +23,27 @@ function firstSentence(text: string | undefined) {
   return match?.[1] ?? text;
 }
 
+/** 라벨과 계통이 표기만 다른지 비교하려고 ×/x, 대소문자, 공백을 맞춘다 */
+function normalizeName(text: string) {
+  return text
+    .toLowerCase()
+    .replace(/×/g, "x")
+    .replace(/\s*x\s*/g, " x ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 /** 보유 개체 플레이트: 정사각 사진 한 장과 이름, 라벨, 출처, 계통, 메모의 첫 문장 */
 export function SpecimenCard({ specimen, trackingCount = 0 }: SpecimenCardProps) {
   // 파일명 번호가 큰 쪽(최근 촬영본)이 뒤에 오므로 마지막 장을 대표 사진으로 쓴다
   const cover = specimen.photos.at(-1);
   const note = firstSentence(specimen.noteKo);
+  // 계통이 라벨을 그대로 되풀이하면 한 줄을 아낀다
+  const parentage =
+    specimen.parentage &&
+    normalizeName(specimen.parentage) !== normalizeName(specimen.label)
+      ? specimen.parentage
+      : null;
 
   return (
     <li className="plate">
@@ -37,7 +53,7 @@ export function SpecimenCard({ specimen, trackingCount = 0 }: SpecimenCardProps)
             <Image
               alt={`${specimen.displayName} 보유 사진`}
               height={cover.height}
-              sizes="(max-width: 60rem) 100vw, 22vw"
+              sizes="(max-width: 40rem) 50vw, (max-width: 60rem) 40vw, 22vw"
               src={cover.src}
               width={cover.width}
             />
@@ -57,9 +73,7 @@ export function SpecimenCard({ specimen, trackingCount = 0 }: SpecimenCardProps)
           {specimen.photos.length > 0 ? <li>사진 {specimen.photos.length}장</li> : null}
           {trackingCount > 0 ? <li>증빙 {trackingCount}장</li> : null}
         </ul>
-        {specimen.parentage ? (
-          <p className="plate-line">{specimen.parentage}</p>
-        ) : null}
+        {parentage ? <p className="plate-line">{parentage}</p> : null}
         {note ? <p className="plate-line">{note}</p> : null}
       </div>
     </li>
