@@ -206,6 +206,23 @@
           "date": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": "michelle-x-red-crystallinum",
+      "sourceDir": "Michelle x RedCrystallinum",
+      "displayName": "미쉘 × 레드 크리스탈리넘",
+      "label": "A. Michelle #A X RC #B (1/3)",
+      "kind": "hybrid",
+      "parentage": "Michelle #A × RedCrystallinum #B",
+      "provenanceGrade": "documented",
+      "noteKo": "가온님이 모주로도 쓰던 미쉘 × 레드 크리스탈리넘 개체의 클론. 1차 구매자 코모리(@komori.kr)님이 보유하던 것을 2026-11-30 당근 거래로 구매함. 입금과 거래 창구는 @malc.gp님이 맡았고 거래 자리에 코모리님도 함께 있었음. 이후 판매자와 대화로 코모리님에게서 구매한 것(2차 구매자)으로 정리하고, @malc.gp님은 보증인으로 남기로 함. 증빙은 판매 측이 보여 준 모주 사진(붉은 새잎에 분홍빛 잎맥), 코모리님이 발급한 택, 판매자와 나눈 대화 캡처 2장. 택 표기는 'A. Michelle #A X RC #B (1/3)', '260630 GAON (30)'. 가온님이 발급한 택은 다른 구매자가 가져가 없음. 받은 개체는 잎 3장으로, 짙은 녹색 잎에 은백색 잎맥, 주맥은 분홍빛이고 엽병은 짙은 자주색.",
+      "events": [
+        {
+          "type": "note",
+          "summary": "코모리님 개체를 당근 거래로 구매 (@malc.gp님 보증)",
+          "date": "2026-11-30"
+        }
+      ]
     }
   ]
 }

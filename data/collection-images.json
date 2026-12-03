@@ -251,5 +251,21 @@
   },
   "antolakii-no3": {
     "photos": []
+  },
+  "michelle-x-red-crystallinum": {
+    "photos": [
+      {
+        "src": "/collection/michelle-x-red-crystallinum/01-8aa57f8d.jpg",
+        "width": 768,
+        "height": 1024,
+        "original": "docs/ref/Michelle x RedCrystallinum/5B5E39F4-C0D4-4728-A53E-FA5DAD872951_1_105_c.jpeg"
+      },
+      {
+        "src": "/collection/michelle-x-red-crystallinum/02-bc1f649c.jpg",
+        "width": 1162,
+        "height": 1600,
+        "original": "docs/ref/Michelle x RedCrystallinum/16D728CE-ECF2-4EF6-95FB-3477519D073D_1_201_a.jpeg"
+      }
+    ]
   }
 }
