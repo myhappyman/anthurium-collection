@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "안스리움 보유 개체 아카이브",
     start_url: "/",
     display: "standalone",
-    background_color: "#f4f1e8",
-    theme_color: "#102a22",
+    background_color: "#f3ece0",
+    theme_color: "#f3ece0",
     lang: "ko",
     icons: [
       {

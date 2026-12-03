@@ -13,14 +13,14 @@ export default function DashboardPage() {
       </div>
       {!isConfigured ? (
         <div className="setup-notice">
-          <strong>로컬 애플리케이션 기반이 준비됐습니다.</strong>
+          <strong>Supabase가 아직 연결되지 않았습니다.</strong>
           <p>
-            Supabase 프로젝트를 연결하면 휴대폰과 PC에서 같은 데이터를 사용할 수
-            있습니다. 연결 전에도 화면과 스키마 구현을 계속 검증할 수 있습니다.
+            연결하기 전에는 아래 기록을 저장할 수 없습니다. 보유 개체 목록은
+            연결과 상관없이 볼 수 있습니다.
           </p>
         </div>
       ) : null}
-      <ol className="dashboard-actions">
+      <ul className="dashboard-actions">
         <li>
           <Link className="dashboard-action-card" href="/dashboard/genotypes/new">
             <strong>유전 개체 등록</strong>
@@ -42,7 +42,7 @@ export default function DashboardPage() {
             <p>같은 유전형 아래 새로운 복제 화분을 만듭니다.</p>
           </Link>
         </li>
-      </ol>
+      </ul>
     </section>
   );
 }

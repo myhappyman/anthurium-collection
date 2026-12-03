@@ -6,6 +6,7 @@ import {
   collectionImagesSchema,
   type ProvenanceGrade,
   type Specimen,
+  type SpecimenEvent,
 } from "./collection.types";
 
 const collectionData = collectionDataSchema.parse(collectionJson);
@@ -26,6 +27,31 @@ const specimenById = new Map(
 
 export function getSpecimens(): readonly Specimen[] {
   return specimens;
+}
+
+/** collection.json은 들인 순서대로 쌓이므로, 뒤집으면 최근 들인 개체가 앞에 온다 */
+export function getSpecimensNewestFirst(): readonly Specimen[] {
+  return [...specimens].reverse();
+}
+
+export type DatedEvent = SpecimenEvent & {
+  date: string;
+  specimen: Specimen;
+};
+
+/** 날짜가 적힌 특이사항만 모아 최근 것부터 (같은 날이면 나중에 적힌 것이 먼저) */
+export function getRecentEvents(count: number): DatedEvent[] {
+  const dated = specimens.flatMap((specimen) =>
+    specimen.events.flatMap((event) =>
+      event.date ? [{ ...event, date: event.date, specimen }] : [],
+    ),
+  );
+
+  return dated
+    .map((event, index) => ({ event, index }))
+    .sort((a, b) => b.event.date.localeCompare(a.event.date) || b.index - a.index)
+    .slice(0, count)
+    .map(({ event }) => event);
 }
 
 export function getSpecimen(id: string): Specimen | undefined {

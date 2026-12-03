@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { ServiceWorkerRegistration } from "@/components/pwa/service-worker-registration";
+import { SiteNav } from "@/components/site-nav";
 
 import "./globals.css";
 
@@ -15,8 +16,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#163f33",
-  colorScheme: "dark",
+  themeColor: "#f3ece0",
+  colorScheme: "light",
 };
 
 type RootLayoutProps = Readonly<{
@@ -35,7 +36,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
         />
         {/* eslint-disable-next-line @next/next/no-page-custom-font -- app router root layout: the link serves every page */}
         <link
-          href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&family=Noto+Serif+KR&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap"
           rel="stylesheet"
         />
       </head>
@@ -46,22 +47,15 @@ export default function RootLayout({ children }: RootLayoutProps) {
               <span aria-hidden="true" className="brand-mark" />
               Anthurium Archive
             </Link>
-            <nav aria-label="주요 메뉴">
-              <Link href="/specimens">보유 개체</Link>
-              <Link href="/dashboard">관리</Link>
-            </nav>
+            <SiteNav />
           </div>
         </header>
         <main id="main">{children}</main>
         <footer className="site-footer">
           <div className="container site-footer-row">
-            <p className="site-footer-mark">Anthurium Archive</p>
             <p className="site-footer-close">
-              보유 개체
-              <br />
-              사진
-              <br />
-              출처 기록
+              <span className="site-footer-mark">Anthurium Archive</span>
+              직접 기르는 개체의 사진과 출처 기록
             </p>
           </div>
         </footer>
