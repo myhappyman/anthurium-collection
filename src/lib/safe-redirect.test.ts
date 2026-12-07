@@ -25,6 +25,14 @@ describe("safeRedirectPath", () => {
     assert.equal(safeRedirectPath("/\n/evil.example", origin), "/dashboard");
   });
 
+  it("점 경로가 정리되며 \"//\"가 되는 주소를 막는다", () => {
+    assert.equal(safeRedirectPath("/.//evil.example", origin), "/dashboard");
+    assert.equal(safeRedirectPath("/%2e//evil.example", origin), "/dashboard");
+    assert.equal(safeRedirectPath("/x/..//evil.example", origin), "/dashboard");
+    assert.equal(safeRedirectPath("/x/%2e%2e//evil.example", origin), "/dashboard");
+    assert.equal(safeRedirectPath("/dashboard/./specimens", origin), "/dashboard/specimens");
+  });
+
   it("기본 경로를 바꿀 수 있다", () => {
     assert.equal(safeRedirectPath("//evil.example", origin, "/"), "/");
   });

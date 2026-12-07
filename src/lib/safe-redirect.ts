@@ -4,6 +4,7 @@
  * "/"로 시작하는지만 보면 "//evil.example"(프로토콜 상대 주소)이나 "/\\evil.example"(브라우저가
  * 역슬래시를 슬래시로 읽음)이 통과해 외부 사이트로 보내진다. 그래서 실제 URL로 풀어 본 뒤
  * 출처(origin)가 같은 경우에만 경로·쿼리·해시를 돌려주고, 나머지는 기본 경로로 보낸다.
+ * 풀린 경로도 다시 본다: "/.//evil.example"은 점 경로가 정리되며 "//evil.example"이 된다.
  */
 export function safeRedirectPath(
   next: string | null | undefined,
@@ -27,5 +28,12 @@ export function safeRedirectPath(
     return fallback;
   }
 
-  return `${target.pathname}${target.search}${target.hash}`;
+  const path = `${target.pathname}${target.search}${target.hash}`;
+
+  // 돌려줄 값도 다시 같은 출처로 풀리는지 확인한다 (점 경로 정리로 "//"가 생기는 경우)
+  if (path.startsWith("//") || new URL(path, origin).origin !== target.origin) {
+    return fallback;
+  }
+
+  return path;
 }

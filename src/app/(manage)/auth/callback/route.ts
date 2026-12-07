@@ -15,8 +15,11 @@ export async function GET(request: NextRequest) {
     const supabase = await createClient();
     const { error } = await supabase.auth.exchangeCodeForSession(code);
 
-    if (!error) {
-      return NextResponse.redirect(new URL(safeNext, requestUrl.origin));
+    const destination = new URL(safeNext, requestUrl.origin);
+
+    // 마지막 방어선: 어떤 경우에도 다른 사이트로는 보내지 않는다
+    if (!error && destination.origin === requestUrl.origin) {
+      return NextResponse.redirect(destination);
     }
   }
 
