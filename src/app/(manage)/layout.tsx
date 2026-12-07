@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import { ServiceWorkerRegistration } from "@/components/pwa/service-worker-registration";
 import { SiteNav } from "@/components/site-nav";
 
-import "./globals.css";
+import "../globals.css";
 
 export const metadata: Metadata = {
   title: {
