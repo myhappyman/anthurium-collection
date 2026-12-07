@@ -20,3 +20,6 @@ supabase/.temp/
 
 # bkit 플러그인 상태·감사 기록 (로컬 전용)
 .bkit/
+
+# tasteskill 작업 기록(뽑기 이력·검사 결과)
+.taste-skill/

@@ -1,0 +1,127 @@
+/* Anthurium Archive: the palette start.mjs dealt (moss-sand, fraunces), kept as printed,
+   with the Korean faces added behind the Latin ones. Then page CSS only where the kit says page CSS. */
+:root {
+  --p-bg: #ddd6c6; --p-surface: #d2cab8; --p-ink: #2a2a26; --p-muted: #55534b;
+  --p-accent: #4f6238; --p-accent-ink: #ffffff; --p-action: #4f6238; --p-action-ink: #ffffff;
+  --p-inv-bg: #2a2a26; --p-inv-surface: #353430; --p-inv-ink: #ddd6c6; --p-inv-muted: #a39e92;
+  --p-inv-accent: #ddd6c6; --p-inv-accent-ink: #2a2a26; --p-inv-action: #ddd6c6; --p-inv-action-ink: #2a2a26;
+  --font-display: "Fraunces", "Noto Serif KR", Georgia, serif;
+  --font-text: "Figtree", "Noto Sans KR", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.028em;
+  --display-axes: 'SOFT' 30, 'WONK' 0;
+}
+
+/* the owner's own mark (public/brand-mark.png), painted in the text colour beside the name */
+.brand-mark { flex: none; display: inline-block; width: 1.35em; aspect-ratio: 242 / 256; background-color: currentColor;
+  -webkit-mask: url("/brand-mark.png") center / contain no-repeat; mask: url("/brand-mark.png") center / contain no-repeat; }
+.nav__logo:has(> .brand-mark) { gap: var(--s-3); }
+
+/* Korean: never break inside a word */
+h1, h2, h3, .t-card, .tile__head, .mo-wh__text, .rows__name { word-break: keep-all; overflow-wrap: break-word; }
+/* Hangul at a serif's negative tracking crowds; hold it nearer zero */
+:lang(ko) :is(h1, h2) { letter-spacing: -0.01em; }
+
+/* home: the range rows (four 4:5 tiles) and the link under the second row */
+#specimens .range { align-self: start; }
+.range__more { margin-top: var(--s-6); }
+.tile__facts { overflow-wrap: anywhere; }
+
+/* home: the principle statement beside the seller's label it is copied from (7/5 split) */
+.record-principle { height: 100%; grid-template-rows: minmax(0, 1fr); align-content: stretch; align-items: stretch; }
+.record-principle__text { display: flex; flex-direction: column; gap: var(--s-5); align-items: flex-start; }
+.record-principle__frame { display: block; overflow: clip; border-radius: var(--r-lg); height: 100%; min-height: 0; }
+.record-principle__frame > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .record-principle__text { grid-column: 1 / span 7; }
+  .record-principle__frame { grid-column: 8 / -1; }
+}
+@media (max-width: 639px) {
+  .record-principle { height: auto; grid-template-rows: none; }
+  .record-principle > * { grid-column: 1 / -1; }
+  .record-principle__frame { height: auto; aspect-ratio: 4 / 3; }
+}
+
+/* home: the pair, two photographs at 4:3, tops level */
+.pair__frame { aspect-ratio: 4 / 3; overflow: clip; border-radius: var(--r-lg); display: block; }
+.pair__frame > img { width: 100%; height: 100%; object-fit: cover; }
+
+/* home: the log split, the rows on span-7, the photograph takes what the screen leaves */
+.log { min-height: 0; }
+.log__frame { display: block; overflow: clip; border-radius: var(--r-lg); height: 100%; min-height: 240px; }
+.log__frame > img { width: 100%; height: 100%; object-fit: cover; }
+.log .rows a.rows__name { text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+.log .rows a.rows__name:hover { text-decoration: underline; text-underline-offset: 4px; }
+/* tablet (640 to 1023): the range keeps four across, the pair and the log split stay side by side,
+   so each section holds its screens there too */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #specimens .range > .tile { grid-column: span 3; }
+  #one .pair > .pair__frame { grid-column: span 6; aspect-ratio: 2 / 3; }
+  #log .log > .rows { grid-column: 1 / span 7; }
+  #log .log > .log__frame { grid-column: 8 / -1; }
+}
+/* phone: a focused link scrolls into view above the action bar, never under it */
+@media (max-width: 639px) { html:has(> body > nav.actionbar) { scroll-padding-bottom: calc(64px + env(safe-area-inset-bottom) + 16px); } }
+/* phone: the hero's photograph at 4:3 (390x293), so the first screen ends on it */
+@media (max-width: 639px) {
+  .hero--product .hero__stage { aspect-ratio: 16 / 10; }
+  .log__frame { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
+  /* the pair stays two across at 4:5, so the dark band holds one phone screen */
+  #one .pair > .pair__frame { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
+  /* the log stacks: rows, then the photograph, and the section grows with them */
+  #log .log { flex: none; }
+  #log .log > * { grid-column: 1 / -1; }
+  /* the range: square tiles two across, so eight tiles with their labels hold two phone screens */
+  #specimens .tile { --tile-ratio: 1 / 1; }
+  .footer__col a { display: inline-flex; align-items: center; min-height: 44px; }
+  /* the list page has no hero button for the phone bar to wait on: its main action lives in the menu sheet */
+  html:has(.archive) .nav:not(.is-open) .nav__actions { display: none; }
+  html:has(.archive) .nav:not(.is-open) .nav__toggle { margin-left: auto; }
+}
+
+/* list and record pages: an archive flows at its own length (main > div, outside the screen rule) */
+.archive { padding: calc(var(--nav) + var(--hgap)) 0 var(--s-9); }
+.archive-footer { padding-block: var(--s-9) var(--s-6); }
+
+/* list page */
+.archive__head { display: grid; gap: var(--s-5); max-width: 760px; }
+.archive__jump { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-6); }
+.archive__group { margin-top: var(--s-9); scroll-margin-top: calc(var(--nav) + var(--s-5)); }
+.archive__group > h2 { margin-bottom: var(--head-gap); }
+.archive__tiles { list-style: none; margin: 0; padding: 0; row-gap: var(--s-7); }
+.archive__tiles > li { grid-column: span 3; }
+.tile__line { color: var(--muted); font-size: var(--t-small); margin-top: calc(-1 * var(--s-2)); }
+@media (min-width: 640px) and (max-width: 1023px) { .archive__tiles > li { grid-column: span 4; } }
+@media (max-width: 639px) { .archive__tiles > li { grid-column: span 6; } }
+
+/* record page: the 7/5 split (the home's log split), the facts as spec rows, photos three across */
+.crumbs { display: flex; align-items: center; gap: var(--s-3); color: var(--muted); font-size: var(--t-small); margin-bottom: var(--s-6); }
+.crumbs .link { font-size: var(--t-small); }
+.crumbs .link::after { content: none; }
+.record { align-items: start; row-gap: var(--s-7); }
+.record__text { display: grid; gap: var(--s-5); align-content: start; }
+.record__label { color: var(--muted); font-size: var(--t-lead); }
+.record__facts > div { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: var(--s-4); padding-block: var(--s-4); border-bottom: 1px solid var(--line); }
+.record__facts dt, .record__facts dd { margin: 0; }
+.record__cover { display: block; aspect-ratio: 4 / 5; overflow: clip; border-radius: var(--r-lg); }
+.record__cover > img, .record__photo > img, .record__tracking .frame > img { width: 100%; height: 100%; object-fit: cover; }
+.record__section { margin-top: var(--s-9); }
+.record__section > h2 { margin-bottom: var(--head-gap); }
+.record__photos { list-style: none; margin: 0; padding: 0; }
+.record__photo, .record__tracking .frame { display: block; aspect-ratio: 4 / 5; overflow: clip; border-radius: var(--r-lg); }
+.record__events { list-style: none; margin: 0; padding: 0; max-width: 860px; }
+.doc-body { max-width: 62ch; font-size: var(--t-body); line-height: 1.7; white-space: pre-line; }
+.note-toggle { display: none; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .record__text { grid-column: 1 / span 7; }
+  .record__cover { grid-column: 8 / -1; }
+}
+@media (max-width: 639px) {
+  .record__photos > li { grid-column: 1 / -1; }
+  .record__tracking > li { grid-column: span 6; }
+  .record__facts > div { grid-template-columns: 6em minmax(0, 1fr); }
+  .note-clamp:not([data-open="true"]) .doc-body { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .note-toggle { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); font-weight: 500; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+}
+.record__title--long { font-size: var(--t-h2); line-height: 1.1; }
