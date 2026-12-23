@@ -12,7 +12,8 @@ import {
 const collectionData = collectionDataSchema.parse(collectionJson);
 const collectionImages = collectionImagesSchema.parse(collectionImagesJson);
 
-const specimens: readonly Specimen[] = collectionData.specimens.map((record) => {
+const owned = collectionData.specimens.filter((record) => record.status === "owned");
+const specimens: readonly Specimen[] = owned.map((record) => {
   const images = collectionImages[record.id];
 
   return {

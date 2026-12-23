@@ -12,6 +12,7 @@
     },
     {
       "id": "michelle-x-michelle",
+      "status": "sold",
       "sourceDir": "Michelle x Michelle",
       "displayName": "미쉘 × 미쉘",
       "label": "Michelle x Michelle",
@@ -154,8 +155,8 @@
       "label": "RedCrystallinum Var x (RedDorayaki x K.O.S)",
       "kind": "hybrid",
       "parentage": "RedCrystallinum Var × (RedDorayaki × K.O.S)",
-      "provenanceGrade": "none",
-      "noteKo": "나눔 받은 씨들링이 깨어난 개체. 이벤트로 받은 2개 중 하나만 살아남아 키우는 중. 'Var'와 'K.O.S'는 자료에 설명이 없어 폴더명 그대로 기록. 레드 도라야끼는 도감의 도라야끼와 같은 계통인지 미확인."
+      "provenanceGrade": "photo",
+      "noteKo": "아임히얼가든 개체. 모주는 바리에가타 레드 크리스탈리넘, 부주는 레드 도라야끼 × K.O.S. 모주는 짙은 녹색 잎에 주황빛 무늬가 크게 들어간 개체이고, 부주는 짙은 자주색의 둥근 잎에 분홍빛 잎맥. 이 개체에는 바리에가타(무늬)가 발현되지 않음. 나눔 이벤트로 받은 씨들링 2개 중 하나만 살아남아 키우는 중. 모주·부주 사진 1장이 증빙으로 있으며, 사진 속 표기는 'Red Crystallinum', 'R-Dorayaki x KOS'. 'K.O.S'는 자료에 설명이 없어 표기 그대로 기록."
     },
     {
       "id": "papillilaminum-panama",

@@ -29,6 +29,7 @@ const specimenEventSchema = z.object({
 
 export const specimenSchema = z.object({
   id: z.string().min(1),
+  status: z.enum(["owned", "sold"]).default("owned"),
   sourceDir: z.string().min(1),
   /** 대표 사진으로 쓸 원본 파일명(docs/ref/<sourceDir>/ 기준). 없으면 파일명 순서의 마지막 사진 */
   coverPhoto: z.string().min(1).optional(),
@@ -65,6 +66,12 @@ export const privateCollectionSchema = z.object({
     z.string(),
     z.object({
       acquisition: acquisitionSchema.nullable(),
+      sale: z.object({
+        date: z.string().date(),
+        buyer: z.string().min(1),
+        channel: z.string().min(1),
+        price: z.number().int().nonnegative(),
+      }).optional(),
     }),
   ),
 });
